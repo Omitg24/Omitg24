@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 72" width="620" height="72" role="img" aria-label="Omar Teixeira González">
+<defs>
+<linearGradient id="t" gradientUnits="userSpaceOnUse" x1="93.0" y1="0" x2="527.0" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#0F4C8A"/><stop offset=".5" stop-color="#2F7CC4"/><stop offset="1" stop-color="#66788C"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;206 0;0 0" dur="12s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="l"><stop offset="0" stop-color="#2F7CC4" stop-opacity="0"/><stop offset=".5" stop-color="#2F7CC4"/><stop offset="1" stop-color="#2F7CC4" stop-opacity="0"/></linearGradient>
+</defs>
+<text x="310.0" y="52" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-.5" fill="url(#t)">Omar Teixeira González</text>
+
+</svg>

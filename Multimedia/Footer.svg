@@ -1,82 +1,12 @@
-<svg viewBox="0 0 115 25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110">
 <style>
-svg {
-  width: 100%;
-  position: fixed;
-  top: -1px;
-  transform: rotate(360deg);
-  overflow:visible;
-}
-.wave {
-    animation: wave 5s linear;
-    animation-iteration-count: infinite;  
-}
-#wave2 {
-  animation-duration: 10s;
-  animation-direction: reverse;
-  opacity: .9;
-}
-#wave3 {
-  animation-duration: 5s;
-  opacity:.6;
-}
-@keyframes wave {
-  0% {
-        fill: #FF0000 ;
-        transform: translateX(-0%);
-      }
-  10% {
-        fill: #FF8700 ;
-        transform: translateX(-10%);
-      }
-  20% {
-        fill: #FFD300 ;
-        transform: translateX(-20%);
-      }
-  30% {
-        fill: #DEFF0A ;
-        transform: translateX(-30%);
-      }
-  40% {
-        fill: #A1FF0A ;
-        transform: translateX(-40%);
-      }
-  50% {
-        fill: #0AFF99 ;
-        transform: translateX(-50%);
-      }
-  60% {
-        fill: #0AEFFF ;
-        transform: translateX(-60%);
-      }
-  70% {
-        fill: #147DF5 ;
-        transform: translateX(-70%);
-      }
-  80%{
-        fill: #580AFF ;
-        transform: translateX(-80%);
-      }
-  90%{
-        fill: #BE0AFF;
-        transform: translateX(-90%);
-      }
-  100%{
-        fill: #FF0000 ;
-        transform: translateX(-100%);
-      }
-    }
-}
+.w{animation:m 14s linear infinite}
+.b{fill:#9fb3c8;opacity:.35;animation-duration:22s;animation-direction:reverse}
+.f{fill:url(#g);opacity:.75}
+@keyframes m{to{transform:translateX(-1200px)}}
+@media (prefers-reduced-motion:reduce){.w{animation:none}}
 </style>
-
-<defs> 
-  <filter id="anim">
-    <feGaussianBlur in="SourceGraphic" stdDeviation="1" result="blur"/>
-    <feColorMatrix in="blur" mode="matrix" values="           1 0 0 0 0             0 1 0 0 0             0 0 1 0 0             0 0 0 13 -9" result="anim"/>
-    <xfeBlend in="SourceGraphic" in2="anim"/>
-  </filter>
-  <path id="wave" d="M 0,10 C 30,10 30,15 60,15 90,15 90,10 120,10 150,10 150,15 180,15 210,15 210,10 240,10 v 28 h -240 z"/>
-</defs> 
-<use id="wave2" class="wave" xlink:href="#wave" x="0" y="0"/>
-<use id="wave3" class="wave" xlink:href="#wave" x="0" y="-2"/> 
+<linearGradient id="g"><stop offset="0" stop-color="#2f6fb0"/><stop offset=".25" stop-color="#8fb8de"/><stop offset=".5" stop-color="#2f6fb0"/><stop offset=".75" stop-color="#8fb8de"/><stop offset="1" stop-color="#2f6fb0"/></linearGradient>
+<path class="w b" d="M0 50C200 50 400 20 600 20S1000 50 1200 50 1600 20 1800 20 2200 50 2400 50V110H0Z"/>
+<path class="w f" d="M0 60C200 60 400 90 600 90S1000 60 1200 60 1600 90 1800 90 2200 60 2400 60V110H0Z"/>
 </svg>

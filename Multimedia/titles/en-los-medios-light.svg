@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 50" width="420" height="50" role="img" aria-label="En los medios">
+<defs>
+<linearGradient id="t" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="300" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#0F4C8A"/><stop offset=".5" stop-color="#2F7CC4"/><stop offset="1" stop-color="#66788C"/></linearGradient>
+<linearGradient id="l"><stop offset="0" stop-color="#0F4C8A"/><stop offset="1" stop-color="#66788C" stop-opacity="0"/></linearGradient>
+</defs>
+<text x="0" y="31" text-anchor="start" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="-.5" fill="url(#t)">En los medios</text>
+<rect x="0" y="44" width="420" height="2" rx="1" fill="url(#l)"/>
+</svg>

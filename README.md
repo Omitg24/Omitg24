@@ -1,320 +1,223 @@
 <div align="center">
 
-<sub>🇬🇧 <b>English (you are here)</b> · 🇪🇸 <a href="README.es.md">Leer en español</a></sub>
+<sub><b>English</b> · <a href="README.es.md">Español</a></sub>
 
-# Omar Teixeira González
+<h1 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Multimedia/titles/omar-teixeira-gonzalez-dark.svg" />
+  <img src="Multimedia/titles/omar-teixeira-gonzalez-light.svg" alt="Omar Teixeira González" width="620" />
+</picture>
+</h1>
 
-### <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C40000&center=true&vCenter=true&width=560&lines=Software+Engineer;MSc+in+Artificial+Intelligence;Substitute+Professor;Machine+Learning+%7C+Full-Stack+%7C+Data;From+the+lab+to+production" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=4A90D0&center=true&vCenter=true&width=560&height=36&lines=Software+Engineer;MSc+in+Artificial+Intelligence;Substitute+Professor;From+the+lab+to+production" alt="Software Engineer, MSc in Artificial Intelligence, Substitute Professor" />
 
-<img src="https://komarev.com/ghpvc/?username=omitg24&label=Profile%20views&color=c40000&style=flat-square" alt="Profile views counter" />
-
-[![Email](https://img.shields.io/badge/Email-c40000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omartg24@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-teixeiragonzalez/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Omitg24)
-[![Portfolio](https://img.shields.io/badge/omarteixeira.com-c40000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://omarteixeira.com/en/)
+<a href="https://omarteixeira.com/en/"><img src="https://img.shields.io/badge/omarteixeira.com-2f6fb0?style=flat-square&logo=googlechrome&logoColor=white" alt="omarteixeira.com" height="24" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/omar-teixeiragonzalez/"><img src="https://img.shields.io/badge/LinkedIn-4a5563?style=flat-square" alt="LinkedIn" height="24" /></a>
+&nbsp;
+<a href="mailto:omartg24@gmail.com"><img src="https://img.shields.io/badge/Email-4a5563?style=flat-square&logo=gmail&logoColor=white" alt="Email" height="24" /></a>
+&nbsp;
+<a href="https://omarteixeira.com/cv/omar_teixeira_cv-en.pdf"><img src="https://img.shields.io/badge/CV-4a5563?style=flat-square" alt="CV" height="24" /></a>
 
 <br>
 
-<a href="https://ratiox.net"><img src="Multimedia/RatioX-Icon.png" alt="RatioX.net" title="RatioX.net" width="56" /></a><br>
-<sub><a href="https://ratiox.net">RatioX.net</a></sub>
+<a href="https://omitg24.github.io/worldbearer/"><img src="Multimedia/Worldbearer-Icon.png" alt="Worldbearer" title="Worldbearer" width="60" height="60" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://ratiox.net"><img src="Multimedia/app-icon.svg" alt="RatioX" title="RatioX" width="60" height="60" /></a>
 
 </div>
 
 <br>
 
-## 👋 About me
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Multimedia/titles/about-me-dark.svg" />
+  <img src="Multimedia/titles/about-me-light.svg" alt="About me" width="420" />
+</picture>
+</h3>
 
-<div align="justify">
+Software Engineer and MSc in Artificial Intelligence, based in Langreo, Asturias. I teach at the Universidad de Oviedo, build my own products, and create food content as **@omarxteixeira**.
 
-Software Engineer (Universidad de Oviedo) and MSc in Artificial Intelligence (Universidad Politécnica de Madrid), based in Langreo, Asturias. I currently teach at the Universidad de Oviedo as a substitute professor and create food content as [@omarxteixeira](https://instagram.com/omarxteixeira).
+My throughline has always been the same: **taking AI from research into the real world**. I've researched sleep quality in arthritis patients with wearables and deep learning, and designed an audio source separation system based on Spiking Neural Networks. I enjoy full-stack development just as much, from the database to deployment.
 
-My throughline has always been the same: taking artificial intelligence from research into the real world. During my internships and my Bachelor's/Master's thesis, I researched sleep quality in arthritis patients using wearable devices and machine learning / deep learning models, exploring transfer learning strategies to classify sleep stages — work that eventually led to a co-authored conference paper. Later, at ITCL Centro Tecnológico, I designed an audio source separation system based on Spiking Neural Networks, built with a modular architecture aimed at scalability and long-term maintainability.
-
-Outside the lab I equally enjoy full-stack development: databases, backend, frontend and deployment, with the same attention to quality I bring to an ML model. And this year I lived a completely different adventure: I was a **contestant on MasterChef Spain, season 14** — an experience that taught me as much about teamwork under pressure as any development sprint.
-
-</div>
-
-```text
-const omar = {
-  location: "Langreo, Asturias, Spain",
-  currently: ["Substitute professor – Universidad de Oviedo", "Food content creator – @omarxteixeira"],
-  education: ["BSc Software Engineering – Universidad de Oviedo", "MSc Artificial Intelligence – UPM"],
-  languages: ["Spanish (native)", "English (B2)"],
-  interests: ["machine learning", "deep learning", "full-stack development", "applied research"],
-  philosophy: "from research to product, without losing rigor along the way"
-};
-```
+In 2026 I was also a **contestant on MasterChef Spain 14**. The rest of the time I'm multithreaded: cooking, film, music, video games, travel and training in parallel, with the occasional deadlock.
 
 <br>
-
-## 💼 Experience
-
-<table>
-<tr><td width="140" valign="top"><b>2026</b><br><sub>Sep – present</sub></td><td align="justify">
-
-**Universidad de Oviedo** — *Substitute Professor* · Asturias
-Teaching Fundamentals of Computing, Software Design, and Intelligent Systems in the Software Engineering degree.
-
-</td></tr>
-<tr><td valign="top"><b>2026</b><br><sub>Apr – present</sub></td><td align="justify">
-
-**[@omarxteixeira](https://instagram.com/omarxteixeira)** — *Social Media Content Creator*
-Food content across social media, combining recipes, tutorials, and the development of my own projects.
-
-</td></tr>
-<tr><td valign="top"><b>2026</b><br><sub>Jan – Apr</sub></td><td align="justify">
-
-**MasterChef Spain, season 14** — *Contestant*
-Contestant on Spain's best-known cooking talent show. An unexpected experience in teamwork, handling pressure, and adapting to a brand-new industry: television.
-
-</td></tr>
-<tr><td valign="top"><b>2025–2026</b><br><sub>Dec – Jan</sub></td><td align="justify">
-
-**ITCL Centro Tecnológico** — *Academic Researcher* · Burgos
-Development of an audio source separation system based on **Spiking Neural Networks (SNNs)**, built with a modular architecture aimed at scalability and maintainability through design patterns. Implementation of different signal encoders and experimentation with multiple model configurations.
-
-</td></tr>
-<tr><td valign="top"><b>2024</b><br><sub>Jun</sub></td><td align="justify">
-
-**Universidad de Oviedo** — *Campus TIC Mentor* · Asturias
-Introductory AI and programming workshops for teenagers, including machine learning sessions with Scratch.
-
-</td></tr>
-<tr><td valign="top"><b>2024</b><br><sub>Jan – Jul</sub></td><td align="justify">
-
-**AI Biomedical Engineering** — *Intern* · Asturias
-Research on sleep quality in arthritis patients using wearables and AI: building data pipelines in Python, applying machine learning / deep learning models, and exploring transfer learning strategies for sleep-stage classification. The project spanned the Bachelor's thesis, the Master's thesis, and a co-authored conference paper.
-
-</td></tr>
-<tr><td valign="top"><b>2023–2024</b><br><sub>Sep – Jul</sub></td><td align="justify">
-
-**Universidad de Oviedo** — *Student Mentor* · Asturias
-Volunteer guidance and support for first-year students.
-
-</td></tr>
-<tr><td valign="top"><b>2023</b><br><sub>Jul – Aug</sub></td><td align="justify">
-
-**hiberus** — *Intern* · Asturias
-Internship in the Liferay department: enterprise application development, CRUD operations, and full-stack collaboration (backend and frontend) in a corporate environment.
-
-</td></tr>
-</table>
-
-<br>
-
-## 🎓 Education
-
-| Institution | Degree | Period |
-|---|---|---|
-| Universidad Politécnica de Madrid | MSc in Artificial Intelligence | 2024 – 2025 |
-| Universidad de Oviedo | BSc in Software Engineering | 2020 – 2024 |
-
-**Certifications:** English Certificate, B2 level (Escuela Oficial de Idiomas de Langreo, 2019) · [Certified Nova Member](https://app.novatalent.com/open/certificate/8ME2SKNYOBY7ZUHTD9SRSDWRF) (Nova Talent, 2026)
-
-<br>
-
-## 📄 Publications
-
-<div align="justify">
-
-> **[Sleep Quality, Artificial Intelligence, and Equine Therapy: Calibration of Low-Cost Actigraphs](https://omarteixeira.com/files/ainise-2024-teixeira-et-al.pdf)**
-> Co-author · AINISE, International Conference on AI and Neuroscience in Engineering, November 2024 (publication pending).
-> Paper derived from the research on sleep quality in equine-assisted therapy, carried out during the internship at AI Biomedical Engineering.
-
-</div>
-
-<br>
-
----
-
-<h2 align="center">
-  <a href="https://ratiox.net">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="Multimedia/RatioX-Logo-Dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="Multimedia/RatioX-Logo-Light.svg" />
-      <img src="Multimedia/RatioX-Logo-Light.svg" alt="RatioX.net" width="300" />
-    </picture>
-  </a>
-</h2>
-
-<p align="center"><b>My personal project</b></p>
-
-<div align="justify">
-
-**[RatioX.net](https://ratiox.net)** is a recipes and cooking-content website that I design, build, and maintain solo, with connected recipes to make the most of ingredients, time, and money. It was born out of my time on **MasterChef Spain, season 14**, and has a presence on Instagram, YouTube, TikTok, Facebook, and X as [@omarxteixeira](https://instagram.com/omarxteixeira).
-
-It's more than a blog: it's a small product with its own modular JavaScript frontend (no frameworks), a search bar with filters by ingredients, course, dish, time, difficulty, diet, content type, and series, an interactive **graph of connected recipes** ("Map"), a shopping list, favorites, and a "Kitchen" section. Deployed as a static site on **Cloudflare Pages**, with Google Analytics behind a custom-built cookie banner.
-
-</div>
 
 <div align="center">
 
-`HTML5` · `CSS3` · `JavaScript` · `Cloudflare Pages` · `PWA`
+<a href="https://omitg24.github.io/worldbearer/"><img src="Multimedia/Worldbearer-Icon.png" alt="" width="72" height="72" /></a>
 
-[![RatioX.net](https://img.shields.io/badge/Visit-RatioX.net-c40000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ratiox.net)
+<h3 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Multimedia/titles/worldbearer-dark.svg" />
+  <img src="Multimedia/titles/worldbearer-light.svg" alt="Worldbearer" width="420" />
+</picture>
+</h3>
 
-<sub>📸 [Instagram](https://instagram.com/omarxteixeira) · [YouTube](https://www.youtube.com/@omarxteixeira) · [TikTok](https://tiktok.com/@omarxteixeira) · [Facebook](https://www.facebook.com/omarxteixeira) · [X](https://x.com/omarxteixeira)</sub>
+**Your travels and your Google Maps Timeline, on a living globe.**
 
-</div>
+From space down to street level. The countries you've visited light up, and Cronos relives any month or year, following you on foot, by car, by train or by plane. Eight themes, six languages, in the browser or on your desktop. Open source, with no accounts and no server: your timeline stays on your computer.
 
----
+<img src="Multimedia/Worldbearer-Atlas.png" alt="Worldbearer Titan theme: a bronze Atlas holding a stone globe with the visited countries lit up" width="49%" />
+<img src="Multimedia/Worldbearer-Cronos.png" alt="Cronos replaying a month of trips" width="49%" />
+
+`TypeScript` `MapLibre GL` `WebGL` `Vite` `Tauri`
+
+<a href="https://omitg24.github.io/worldbearer/"><img src="https://img.shields.io/badge/Open_app-2f6fb0?style=flat-square" alt="Open app" height="24" /></a>
+&nbsp;
+<a href="https://github.com/Omitg24/worldbearer/releases/latest"><img src="https://img.shields.io/badge/Download-4a5563?style=flat-square" alt="Download" height="24" /></a>
+&nbsp;
+<a href="https://github.com/Omitg24/worldbearer"><img src="https://img.shields.io/badge/Code-4a5563?style=flat-square&logo=github&logoColor=white" alt="Code" height="24" /></a>
 
 <br>
 
-## 🔭 Featured projects
+<a href="https://ratiox.net"><img src="Multimedia/app-icon.svg" alt="" width="72" height="72" /></a>
 
-<table>
-<tr>
-<td width="50%" valign="top" align="justify">
+<h3 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Multimedia/titles/ratiox-dark.svg" />
+  <img src="Multimedia/titles/ratiox-light.svg" alt="RatioX" width="420" />
+</picture>
+</h3>
 
-**[Bachelor's Thesis · Equine Therapy & Sleep Quality](https://github.com/Omitg24/TFG-Equinotherapy)**
+**Where cooking meets software.**
 
-Intelligent analysis of multivariate sleep data using transfer learning, applied to studying the influence of equine-assisted therapy on arthritis.
+A recipe website I design, build and maintain solo, born out of my time on MasterChef. Every recipe is a node in an interactive graph, connected to the others by ingredient, technique or the moment it was born. With search and filters, a shopping list, favorites, and a custom editor to publish from anywhere.
 
-`Python` · `Machine Learning` · `Applied Research`
+`JavaScript` `Cytoscape.js` `IndexedDB` `GitHub API` `Cloudflare Pages` `PWA`
 
-</td>
-<td width="50%" valign="top" align="justify">
+<a href="https://ratiox.net"><img src="https://img.shields.io/badge/Visit_RatioX-2f6fb0?style=flat-square" alt="Visit RatioX" height="24" /></a>
+&nbsp;
+<a href="https://instagram.com/omarxteixeira"><img src="https://img.shields.io/badge/Instagram-4a5563?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" height="24" /></a>
+&nbsp;
+<a href="https://www.youtube.com/@omarxteixeira"><img src="https://img.shields.io/badge/YouTube-4a5563?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" height="24" /></a>
+&nbsp;
+<a href="https://tiktok.com/@omarxteixeira"><img src="https://img.shields.io/badge/TikTok-4a5563?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" height="24" /></a>
+&nbsp;
+<a href="https://www.facebook.com/omarxteixeira"><img src="https://img.shields.io/badge/Facebook-4a5563?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" height="24" /></a>
+&nbsp;
+<a href="https://x.com/omarxteixeira"><img src="https://img.shields.io/badge/X-4a5563?style=flat-square&logo=x&logoColor=white" alt="X" height="24" /></a>
 
-**[BetterWeather ⭐ 11](https://github.com/Omitg24/BetterWeather)**
+</div>
 
-Android weather app integrating Google Maps and the OpenWeatherMap API, built for a mobile devices course.
+<br>
 
-`Java` · `Android` · `Google Maps API`
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Multimedia/titles/experience-dark.svg" />
+  <img src="Multimedia/titles/experience-light.svg" alt="Experience" width="420" />
+</picture>
+</h3>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="justify">
+**Universidad de Oviedo** · Substitute Professor &nbsp;`Sep 2026 – present`<br>
+Fundamentals of Computing, Software Design, and Intelligent Systems in the Software Engineering degree.
 
-**[Distributed System with Spring ⭐ 5](https://github.com/Omitg24/SDI2223-entrega1-32)**
+**@omarxteixeira** · Content Creator &nbsp;`Apr 2026 – present`<br>
+Recipes, tutorials, and the development of my own projects.
 
-Distributed systems application built with Spring, Thymeleaf, and end-to-end testing with Selenium.
+**MasterChef Spain 14** · Contestant &nbsp;`Jan – Apr 2026`<br>
+Teamwork, pressure, and a crash course in the TV industry.
 
-`Java` · `Spring` · `Selenium`
+**ITCL Centro Tecnológico** · Academic Researcher &nbsp;`Dec 2025 – Jan 2026`<br>
+Audio source separation with Spiking Neural Networks: a modular, scalable training system with different signal encoders.
 
-</td>
-<td width="50%" valign="top" align="justify">
+**AI Biomedical Engineering** · Intern &nbsp;`Jan – Jul 2024`<br>
+Sleep quality in arthritis patients using wearables and AI: Python data pipelines, deep learning, and transfer learning. It led to both my theses and a co-authored conference paper.
 
-**[LoMap](https://github.com/Omitg24/lomap_es3a)**
+**hiberus** · Intern &nbsp;`Jul – Aug 2023`<br>
+Full-stack enterprise application development in the Liferay department.
 
-Location-based mapping app built on GOMap, focused on geospatial exploration.
+<details>
+<summary>Volunteering</summary>
+<br>
 
-`TypeScript` · `Geolocation`
+**Universidad de Oviedo** · Campus TIC Mentor &nbsp;`Jun 2024`<br>
+AI and programming workshops for teenagers: machine learning with Scratch, gesture recognition, and voice-controlled games.
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top" align="justify">
+**Universidad de Oviedo** · Student Mentor &nbsp;`Sep 2023 – Jul 2024`<br>
+Guidance and support for first-year students.
 
-**EaseYourIGStats** · *coming soon*
+</details>
 
-Windows desktop app that turns your Instagram data export into a clear local dashboard. All the analysis happens on your own machine, with nothing uploaded or shared.
+<br>
 
-`Python` · `PySide6` · `Qt Fluent Widgets`
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Multimedia/titles/education-dark.svg" />
+  <img src="Multimedia/titles/education-light.svg" alt="Education" width="420" />
+</picture>
+</h3>
 
-</td>
-</tr>
-</table>
+**MSc in Artificial Intelligence** · Universidad Politécnica de Madrid &nbsp;`2024 – 2025 · GPA 8.42/10`<br>
+Thesis: Intelligent analysis of multivariate sleep data to study the influence of horse-assisted therapy on arthritis.
+
+**BSc in Software Engineering** · Universidad de Oviedo &nbsp;`2020 – 2024 · GPA 7.87/10`<br>
+Thesis: A study on sleep quality in an equine-therapy pilot trial using transfer learning.
+
+<sub>Spanish (native) · English B2 (Escuela Oficial de Idiomas de Langreo, 2019) · <a href="https://app.novatalent.com/open/certificate/8ME2SKNYOBY7ZUHTD9SRSDWRF">Certified Nova Member</a> (Nova Talent, 2026)</sub>
+
+<br>
+
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Multimedia/titles/publication-dark.svg" />
+  <img src="Multimedia/titles/publication-light.svg" alt="Publication" width="420" />
+</picture>
+</h3>
+
+**Sleep Quality, Artificial Intelligence, and Equine Therapy: Calibration of Low-Cost Actigraphs**<br>
+<sub>Co-author · AINISE, November 2024 · Publication pending · <a href="https://omarteixeira.com/files/ainise-2024-teixeira-et-al.pdf">PDF</a></sub><br>
+Validation of low-cost actigraphs against polysomnography, and machine learning models for sleep-stage classification in patients with arthritis.
+
+<br>
+
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Multimedia/titles/in-the-media-dark.svg" />
+  <img src="Multimedia/titles/in-the-media-light.svg" alt="In the media" width="420" />
+</picture>
+</h3>
+
+**TPA**, the Asturian public broadcaster · Regular talk-show panelist, and an interview on *Conexión Asturias* for the launch of RatioX.
+
+**La Nueva España** · [RatioX launch](https://www.lne.es/cuencas/2026/05/12/omar-teixeira-concursante-asturiano-masterchef-129904683.html) · [The judges' favorite](https://www.lne.es/cuencas/2026/04/13/concursante-asturiano-masterchef-14-favorito-129030884.html) · [AI in the kitchen](https://www.lne.es/cuencas/2026/03/31/omar-ingeniero-informatico-asturiano-concursa-128632427.html)
+
+<br>
+
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Multimedia/titles/stack-dark.svg" />
+  <img src="Multimedia/titles/stack-light.svg" alt="Stack" width="420" />
+</picture>
+</h3>
 
 <div align="center">
-<sub>📁 15 public repositories spanning academic, personal, and research projects — <a href="https://github.com/Omitg24?tab=repositories">view all</a></sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Multimedia/Stack-dark.svg" />
+  <img src="Multimedia/Stack-light.svg" alt="Python, Java, C#, C++, Kotlin, TypeScript, JavaScript, PHP, PyTorch, TensorFlow, scikit-learn, React, HTML5, CSS3, Tailwind CSS, Astro, Vite, Tauri, Android, Node.js, Express, Spring, MongoDB, MySQL, SQLite, Elasticsearch, Docker, Azure, Cloudflare, Git, Linux, Jest, Selenium, PyCharm, Figma, Photoshop, Blender, Unity" width="620" />
+</picture>
+
+<sub>Also: React Native · Keras · pandas · NumPy · Jupyter · Oracle · MapLibre GL · Scrum · Kanban</sub>
+
 </div>
 
-<br>
-
-## 🛠️ Tech stack
-
-<details open>
-<summary><b>Languages</b></summary>
-<br>
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" title="Python" alt="python" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" title="Java" alt="java" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" title="C#" alt="csharp" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="cplusplus" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" title="Kotlin" alt="kotlin" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="typescript" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="javascript" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" title="PHP" alt="php" width="40" height="40" />
-</p>
-</details>
-
-<details open>
-<summary><b>AI & data science</b></summary>
-<br>
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" title="PyTorch" alt="pytorch" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="tensorflow" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" title="Keras" alt="keras" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" title="scikit-learn" alt="scikit-learn" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" title="Pandas" alt="pandas" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" title="NumPy" alt="numpy" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" title="Jupyter" alt="jupyter" width="40" height="40" />
-</p>
-</details>
-
-<details open>
-<summary><b>Frontend & mobile</b></summary>
-<br>
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" title="React" alt="react" width="40" height="40" />
-  <img src="https://reactnative.dev/img/header_logo.svg" title="React Native" alt="reactnative" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" title="HTML5" alt="html5" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" title="CSS3" alt="css3" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" title="Android" alt="android" width="40" height="40" />
-</p>
-</details>
-
-<details open>
-<summary><b>Backend & data</b></summary>
-<br>
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" title="Node.js" alt="nodejs" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" title="Express" alt="express" width="40" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" title="Spring" alt="spring" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="mongodb" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="mysql" width="40" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" title="SQLite" alt="sqlite" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" title="Oracle" alt="oracle" width="40" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" title="Elasticsearch" alt="elasticsearch" width="40" height="40" />
-</p>
-</details>
-
-<details open>
-<summary><b>DevOps & testing</b></summary>
-<br>
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" title="Docker" alt="docker" width="40" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" title="Azure" alt="azure" width="40" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/cloudflare/cloudflare-icon.svg" title="Cloudflare Pages" alt="cloudflare" width="40" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" title="Git" alt="git" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" title="Linux" alt="linux" width="40" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" title="Jest" alt="jest" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" title="Selenium" alt="selenium" width="40" height="40" />
-</p>
-</details>
-
-<details open>
-<summary><b>Design & multimedia</b></summary>
-<br>
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" title="Figma" alt="figma" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" title="Photoshop" alt="photoshop" width="40" height="40" />
-  <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" title="Blender" alt="blender" width="40" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" title="Unity" alt="unity" width="40" height="40" />
-</p>
-</details>
+I build with **Claude Code** every day, using my own subagents for architecture, testing, security and code review, plus skills and MCP servers.
 
 <br>
-
-## 📊 GitHub Analytics
 
 <div align="center">
-<img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Omitg24&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub stats" />
-<img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Omitg24&layout=compact&langs_count=8&theme=dark&hide_border=true" alt="Most used languages" />
+
+<img height="150" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Omitg24&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=4a90d0&icon_color=4a90d0&text_color=8b949e&ring_color=4a90d0" alt="GitHub stats" />
+<img height="150" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Omitg24&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=4a90d0&icon_color=4a90d0&text_color=8b949e&ring_color=4a90d0" alt="Most used languages" />
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=omitg24&label=Profile%20views&color=4a5563&style=flat-square" alt="Profile views" />
+
+<sub>Worldbearer screenshots use made-up data. Atlas figure based on <a href="https://sketchfab.com/3d-models/atlas-holding-the-earth-32002a1de62b4b3face6dd55043b6cf6">Atlas holding the Earth</a> by Wabbaboy (CC BY 4.0).</sub>
+
 </div>
 
-<footer>
-  <img src="Multimedia/Footer.svg" alt="footer" />
-</footer>
+<img src="Multimedia/Footer.svg" alt="" width="100%" />
